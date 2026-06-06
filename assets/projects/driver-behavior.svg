@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1d1f"/>
+      <stop offset="100%" stop-color="#434344"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="60"/></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <circle cx="200" cy="120" r="140" fill="white" opacity="0.08" filter="url(#blur)"/>
+  <circle cx="1000" cy="520" r="180" fill="white" opacity="0.1" filter="url(#blur)"/>
+  <text x="600" y="310" text-anchor="middle" fill="white" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Driver Behavior AI</text>
+  <text x="600" y="370" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="22">Project Preview</text>
+  <text x="600" y="620" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="14">Placeholder Image</text>
+</svg>
